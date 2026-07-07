@@ -8,17 +8,13 @@ st.set_page_config(
 )
 
 st.title("🤖 AI FAQ Chatbot")
-
-st.write(
-    "Ask any question. This chatbot is powered by Google Gemini AI."
-)
+st.write("Ask any question. Powered by NVIDIA Nemotron AI.")
 
 question = st.text_input("Enter your question")
 
 if st.button("Ask"):
     if question.strip():
-
-        with st.spinner("Thinking..."):
+        with st.spinner("Generating answer..."):
             answer = get_response(question)
 
         st.success(answer)

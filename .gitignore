@@ -1,5 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
 venv/
 .env
-__pycache__/
-*.pyc
+
+.vscode/
+
+# Streamlit
 .streamlit/
+
+*.log
+
+.DS_Store
+Thumbs.db

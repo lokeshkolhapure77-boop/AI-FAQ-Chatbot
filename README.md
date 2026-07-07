@@ -1,32 +1,45 @@
-# AI FAQ Chatbot
+# 🤖 AI FAQ Chatbot
 
-## Description
-This project is an AI-powered FAQ chatbot developed using Python and Streamlit. It uses Google's Gemini API to answer user questions in natural language.
+An AI-powered FAQ chatbot built using **Python**, **Streamlit**, and the **NVIDIA Nemotron API**. The chatbot accepts user questions and generates intelligent responses using a Large Language Model (LLM).
 
-## Technologies Used
-- Python
+---
+
+## 📌 Features
+
+- AI-powered chatbot
+- Simple and responsive Streamlit interface
+- Uses NVIDIA Nemotron API for natural language responses
+- Secure API key management using `.env`
+- Easy to customize and extend
+
+---
+
+## 🛠️ Technologies Used
+
+- Python 3
 - Streamlit
-- Google Gemini API
+- NVIDIA Nemotron API
+- OpenAI Python SDK
 - python-dotenv
 
-## Features
-- Simple web interface
-- AI-generated responses
-- Secure API key using .env
-- Easy to extend with custom FAQs
+---
 
-## Installation
+## 📂 Project Structure
 
-1. Clone the repository
+AI-FAQ-Chatbot/
+│
+├── app.py
+├── chatbot.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── .env
 
-2. Install dependencies
+---
 
-pip install -r requirements.txt
+## ⚙️ Installation
 
-3. Create a .env file
+### 1. Clone the repository
 
-GEMINI_API_KEY=your_api_key_here
-
-4. Run the project
-
-streamlit run app.py
+```bash
+git clone https://github.com/lokeshkolhapure77-boop/AI-FAQ-Chatbot.git
